@@ -1,0 +1,20 @@
+<html>
+<head>
+       <titie> LISTA DE COLORES </title>
+</head>
+<body>
+<center><p>COLORES </P></center>
+<OL>
+<LI> VERDE </LI>
+<LI> BLANCO </LI>
+<LI>AZUL </LI>
+<LI>ROJO </LI>
+<LI>NARANJA </LI>
+<LI>ROSA </LI>
+<LI> NEGRO </LI>
+<LI> CAFE </LI>
+<LI>  MORADO </LI>
+<LI> GRIS </LI>
+</OL>
+</body>
+</html>

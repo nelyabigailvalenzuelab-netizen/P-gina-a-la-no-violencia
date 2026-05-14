@@ -1,0 +1,20 @@
+<html>
+<head>
+</title> NO A LA VIOLENCIA </title>
+</head>
+<body bgcolor"violet" tex="black" >
+ 
+<i><center><P>¿QUÉ ES LA VIOLENCIA?</P></I></center></i>
+<center><p><h5>La violencia es cualquier tipo de acción que cause daño físico ,psicológico, emocional o verval
+a una persona o grupo</h5></p><center>
+<center> <I><p><h2>TIPOS  DE VIOLENCIA </h2><I><center>
+<center> <h4> volencia física uso de fuerza para causar daño al cuerpo de una persona </h4></p></center>
+<center><p><h5> violencia pscológica  acciones que dañan el autoestima y salud  emocional </h5></p></center>
+<center><p><h6> violencia verval  uso de palabras  para agredir  o lastimar </h6></p> </center>
+
+<IMG SRC="VIOLENCIA01"WILDTH=500 HELGTH=400>
+<a heref="¿como podemos evitar la violencia.html>hipervinculo<a/>
+
+</body>
+</html>
+
